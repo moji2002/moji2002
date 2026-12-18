@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="840" height="300" viewBox="0 0 840 300" role="img" aria-label="Purifai — HTML sanitizer">
+<circle cx="32" cy="42" r="5" fill="#5eead4"/>
+<text x="48" y="48" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" fill="#a7b0b0" text-anchor="start">Node / Edge</text>
+<text x="808" y="48" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" fill="#a7b0b0" text-anchor="end">JavaScript</text>
+<text x="808" y="200" font-family="Arial, Helvetica, sans-serif" font-size="160" font-weight="700" fill="#2b3334" text-anchor="end">P</text>
+<text x="32" y="200" font-family="Arial, Helvetica, sans-serif" font-size="20" font-weight="400" fill="#a7b0b0" text-anchor="start">HTML sanitizer</text>
+<text x="32" y="252" font-family="Arial, Helvetica, sans-serif" font-size="48" font-weight="700" fill="#f2f4f4" text-anchor="start">Purifai</text>
+</svg>
