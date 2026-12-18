@@ -26,7 +26,7 @@
 
 <p>
 <a href="https://worksonmy.dev">Website</a>&nbsp;&nbsp;
-<a href="mailto:it@worksonmy.dev">Email</a>&nbsp;&nbsp;
+<a href="mailto:it@worksonmy.dev">it@worksonmy.dev</a>&nbsp;&nbsp;
 <a href="https://www.linkedin.com/in/mojtaba-beheshti/">LinkedIn</a>&nbsp;&nbsp;
 <a href="https://github.com/moji2002">GitHub</a>
 </p>
