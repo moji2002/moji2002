@@ -31,4 +31,4 @@
 <a href="https://github.com/moji2002">GitHub</a>
 </p>
 
-<a href="https://worksonmy.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg"><img src="assets/footer-light.svg" width="100%" alt="Mojtaba Beheshti — worksonmy.dev"></picture></a>
+<a href="https://worksonmy.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg"><img src="assets/footer-light.svg" width="100%" alt="worksonmy.dev"></picture></a>
