@@ -1,4 +1,4 @@
-<a href="https://worksonmy.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="worksonmy.dev — Full-stack engineer and open-source builder"></picture></a>
+<a href="https://worksonmy.dev"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-site-dark.svg"><img src="assets/hero-site-light.svg" width="100%" alt="worksonmy.dev — Full-stack engineer and open-source builder"></picture></a>
 
 <!-- github:start -->
 <a href="https://github.com/moji2002"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/github-dark.svg"><img src="assets/github-light.svg" width="100%" alt="GitHub — Contributions in the last year: 2,165 / Top languages by commit: TypeScript 50.2%, CSS 23.3%, JavaScript 18.9%, HTML 7.6% / Stats: Commits 3,392 (Own repos 2,898, Other repos 494); Pull requests 13 (Merged 8, Open 4, Closed 1); Issues 6 (Closed 3, Open 3); Stars 65 (1st-pouf 54, fertig 5, react-device-detector-lib 2, 4 others 4); Repositories 9 (moji2002 9)"></picture></a>
