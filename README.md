@@ -1,41 +1,26 @@
-<a href="https://altena.me"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/hero-dark.svg"><img src="assets/hero-light.svg" width="100%" alt="Altena — Software &amp; Infrastructure Engineer / Frontend Developer / 3D Artist — 3DCG / Infrastructure / OSS / Harness engineering / Prompt engineering / Engine design / Model architecture"></picture></a>
+# Mojtaba Beheshti
 
-<!-- github:start -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/github-dark.svg"><img src="assets/github-light.svg" width="100%" alt="GitHub — Contributions in the last year: 3,100 / Top languages by commit: Rust 69.2%, Python 13.9%, TypeScript 6.4%, Swift 5.9%, JavaScript 4.7% / Stats: Commits 2,014 (Own repos 1,958, Other repos 56); Pull requests 39 (Merged 35, Open 2, Closed 2); Issues 26 (Closed 14, Open 12); Stars 58 (Lux 45, combu-tokenizer 5, mosaic-probe-harness 2, 4 others 6); Repositories 34 (4ltena 24, Altena-Works 10)"></picture>
-<!-- github:end -->
+**Full-stack engineer & open-source builder**
 
-<!-- projects:start -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/projects-dark.svg"><img src="assets/projects-light.svg" width="100%" alt="Projects"></picture>
-<a href="https://github.com/4ltena/portfolio"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-portfolio-dark.svg"><img src="assets/tile-portfolio-light.svg" width="100%" alt="portfolio — Website, Live, HTML"></picture></a>
+[Website](https://worksonmy.dev) · [Email](mailto:it@worksonmy.dev) · [LinkedIn](https://www.linkedin.com/in/mojtaba-beheshti/) · [GitHub](https://github.com/moji2002)
 
-<a href="https://altenaworks.dev/"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/altenaworks-dark.svg"><img src="assets/altenaworks-light.svg" width="100%" alt="Altena Works"></picture></a>
-<a href="https://github.com/Altena-Works/research"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-research-dark.svg"><img src="assets/tile-research-light.svg" width="100%" alt="research — Preprints &amp; proofs, Python / Lean"></picture></a><a href="https://github.com/Altena-Works/Noesis"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-noesis-dark.svg"><img src="assets/tile-noesis-light.svg" width="50%" alt="Noesis — Model architecture"></picture></a><a href="https://github.com/Altena-Works/taimatsu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-taimatsu-dark.svg"><img src="assets/tile-taimatsu-light.svg" width="50%" alt="taimatsu — Training engine, v0.1.1, Rust / CUDA"></picture></a><a href="https://github.com/Altena-Works/Lux"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-lux-dark.svg"><img src="assets/tile-lux-light.svg" width="100%" alt="Lux — Inference engine, v1.0.0, Python"></picture></a>
+I build reliable web products and focused open-source tools with **TypeScript, React, Node.js, Bun, and SQL**.
 
-<a href="https://github.com/orgs/Altena-Works/repositories?q=combu"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/series-combu-dark.svg"><img src="assets/series-combu-light.svg" width="100%" alt="Combu series: Tooling for Combu, a small model that reranks kana-kanji conversion candidates for Japanese input."></picture></a>
-<a href="https://github.com/Altena-Works/combu-corpus"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-combu-corpus-dark.svg"><img src="assets/tile-combu-corpus-light.svg" width="50%" alt="combu-corpus — Corpus pipeline, v0.1.0, Rust"></picture></a><a href="https://github.com/Altena-Works/combu-tokenizer"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/tile-combu-tokenizer-dark.svg"><img src="assets/tile-combu-tokenizer-light.svg" width="50%" alt="combu-tokenizer — Tokenizer, v1.2.0, Rust / CUDA"></picture></a>
-<!-- projects:end -->
+## Featured open source
 
-<!-- oss:start -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-dark.svg"><img src="assets/oss-light.svg" width="100%" alt="OSS Contributions — 1 merged PR"></picture>
-<a href="https://github.com/jammaru/sakutto/pull/141"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/oss-jammaru-sakutto-dark.svg"><img src="assets/oss-jammaru-sakutto-light.svg" width="100%" alt="jammaru/sakutto (342 stars): A browser extension for easy on-device translation with a local LLM (PLaMo). Private, free, no server needed. Merged PR: #141 Skip prefetch for already-translated selections (2026-11-19)"></picture></a>
-<!-- oss:end -->
+| Project | Description |
+| --- | --- |
+| **[fertig](https://github.com/moji2002/fertig)** | Modern classless CSS with no build step or dependencies. [Docs](https://moji2002.github.io/fertig/) · [npm](https://www.npmjs.com/package/fertig) |
+| **[Enqiu](https://github.com/moji2002/enqiu)** | A type-safe API for BullMQ. [npm](https://www.npmjs.com/package/enqiu) |
+| **[unsmuggle](https://github.com/moji2002/unsmuggle)** | Zero-dependency detection and decoding for ASCII-smuggled LLM instructions. [npm](https://www.npmjs.com/package/unsmuggle) |
+| **[Purifai](https://github.com/moji2002/purifai)** | Strip-to-text HTML sanitization with contextual output encoding. [npm](https://www.npmjs.com/package/purifai) |
+| **[react-device-detector](https://github.com/moji2002/react-device-detector-lib)** | SSR-safe React components for device-aware rendering. [npm](https://www.npmjs.com/package/react-device-detector) |
+| **[1st-Pouf](https://github.com/moji2002/1st-pouf)** | A playful claymorphism UI kit distributed as a shadcn-style registry. [Demo](https://1st-pouf.worksonmy.dev) |
 
-<!-- skills:start -->
-<picture><source media="(prefers-color-scheme: dark)" srcset="assets/skills-dark.svg"><img src="assets/skills-light.svg" width="100%" alt="Skills — Languages: Python, C, JavaScript, TypeScript, HTML5 / CSS3 / Web / Backend: React, Node.js, Django, Flask / Database: SQLite, PostgreSQL, MySQL / Data Science &amp; AI: NumPy, Pandas, SciPy, scikit-learn, OpenCV / Game &amp; 3D Development: Blender, Maya, Unity, Unreal Engine / IoT &amp; Hardware: Raspberry Pi, Arduino / Infrastructure &amp; DevOps: Docker, Linux, Prometheus / Learning / Interested: Terraform, Ansible, Kubernetes, AWS, PyTorch, PHP, TensorFlow / Dev Tools: Git, VS Code, Claude Code"></picture>
-<!-- skills:end -->
+## Focus
 
-<!-- timeline:start -->
-<a href="https://altena.me/portfolio/timeline.html"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/timeline-dark.svg"><img src="assets/timeline-light.svg" width="100%" alt="Timeline — 30 entries — View all on altena.me"></picture></a>
-<!-- timeline:end -->
+Typed APIs, background jobs, real-time systems, accessible interfaces, measurable performance, and explicit security boundaries.
 
-<p>
-<a href="https://x.com/4ltena"><img src="assets/icon-x.svg" width="24" alt="X"></a>&nbsp;&nbsp;
-<a href="https://qiita.com/4ltena"><img src="assets/icon-qiita.svg" width="24" alt="Qiita"></a>&nbsp;&nbsp;
-<a href="https://note.com/4ltena"><img src="assets/icon-note.svg" width="24" alt="note"></a>&nbsp;&nbsp;
-<a href="https://huggingface.co/4ltena"><img src="assets/icon-hugging-face.svg" width="24" alt="Hugging Face"></a>&nbsp;&nbsp;
-<a href="https://vrchat.com/home/user/usr_e2c1c1db-f880-407b-9eb7-9fa2e6448cd9"><img src="assets/icon-vrchat.svg" width="36" alt="VRChat"></a>&nbsp;&nbsp;
-<a href="https://ko-fi.com/altena"><img src="assets/icon-ko-fi.svg" width="24" alt="Ko-fi"></a>&nbsp;&nbsp;
-<a href="mailto:contact@altena.me"><img src="assets/icon-mail.svg" width="24" alt="Mail"></a>
-</p>
+## Latest
 
-<a href="https://altena.me"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/footer-dark.svg"><img src="assets/footer-light.svg" width="100%" alt="Altena — altena.me"></picture></a>
+- **[leicht](https://github.com/moji2002/leicht)** — a tiny classless-first CSS library: link one file, write ordinary HTML, and ship without a build step. [Docs](https://moji2002.github.io/leicht/)
